@@ -184,4 +184,5 @@ flowchart TD
 
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
+| 28/11 ~22:20 | Thêm `reflection/vu-gia-linh.md`, ghi dòng dùng AI trong `docs/ai-usage.md` (không sửa code, câu thử, kết quả lượt chạy) | Yêu cầu nộp trước 23:59 (guide 5.3) |
 | 28/11 ~22:20 | Thêm `reflection/vo-thi-kim-huyen.md`; cập nhật xác nhận Huyền đã duyệt văn bản/slide/reflection trong `docs/ai-usage.md` | Hoàn thiện phần reflection cá nhân và hồ sơ khai báo dùng AI của Huyền trước hạn chót 23:59 (guide 5.3) |
