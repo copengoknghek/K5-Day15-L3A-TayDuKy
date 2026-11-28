@@ -184,4 +184,4 @@ flowchart TD
 
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
-|  |  |  |
+| 28/11 ~22:20 | Thêm `reflection/vu-gia-linh.md`, ghi dòng dùng AI trong `docs/ai-usage.md` (không sửa code, câu thử, kết quả lượt chạy) | Yêu cầu nộp trước 23:59 (guide 5.3) |
