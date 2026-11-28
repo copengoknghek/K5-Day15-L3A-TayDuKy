@@ -23,6 +23,6 @@ README của nhóm có mục "Dùng AI vào việc gì" (2–3 dòng, bắt bu�
 | Cải tiến cho lượt 2 (CP4) | Claude Code (Sonnet), phiên của Linh | Đọc trace 7 câu trượt, sửa `agent.py` và `app.py` (commit `4c87a12`): mã trích ngắn, thêm mục nộp bài, prompt cho tiền đề sai / mâu thuẫn, không biết lab thì hỏi lại, nhớ số lab trong phiên; ghi `spec.md` §4, §6, §10. Chạy dò bằng model thật trên bộ câu thử trước lượt 2 (không tính là lượt đánh giá) | Linh quyết thêm luật hỏi lab và nhớ lab. Linh xác nhận đã đọc lại thay đổi sáng 28/11 | Linh |
 | Mô phỏng chi phí (CP4) | Claude Code (Sonnet), phiên của Linh | Điền `cost/personas.yaml` từ số ở `spec.md` §2 và bảng giá của đề, chạy `simulate`, nháp `cost/cost-estimate.md` và `spec.md` §8 | Tỉ lệ persona là giả định, ghi *(tự ước tính)*. Linh xác nhận đã kiểm số với file mô phỏng (28/11) | Linh |
 | Reflection của Linh | Claude Code (Sonnet), phiên của Linh | Soạn nháp `reflection/vu-gia-linh.md` từ lịch sử commit và các lượt chạy | Linh xác nhận đã đọc (28/11) | Linh |
-| Reflection của Huân | Claude Code | Soạn nháp `reflection/nguyen-duc-huan.md` từ lịch sử commit, `eval/run-1.csv`, `eval/run-5.csv` | *(chờ làm)* Huân đọc lại, sửa bài học bằng lời của mình | Huân |
+| Reflection của Huân | Claude Code | Soạn nháp `reflection/nguyen-duc-huan.md` từ lịch sử commit, `eval/run-1.csv`, `eval/run-5.csv` | Huân xác nhận đã đọc lại (28/11) | Huân |
 
 **Không dùng AI để:** tạo người được phỏng vấn, trích dẫn, câu trả lời khảo sát; sửa kết quả các lượt đã chạy (`eval/run-*.csv`, `cost/simulate-*.csv`, `traces/`).
