@@ -42,3 +42,19 @@ data/labs/
 # Bản in sẵn chấm thử: có trích đoạn nguyên văn tài liệu lab
 docs/plans/cp2-cham-thu.md
 docs/plans/cp3-doi-chieu-T17.md
+
+# Nháp CP4 của Huân (phiếu thử, bảng đề xuất chấm, so sánh lượt, nháp slide): không commit
+docs/plans/cp4-*-de-xuat.md
+docs/plans/cp4-phieu-*
+docs/plans/cp4-so-sanh-*
+docs/plans/cp4-slide-*
+
+# Kế hoạch / phân công / nháp nộp form của nhóm: tài liệu làm việc, không phải bài nộp
+# Giữ: cp2-cham-thu-output.md (eval/README mục 3 trỏ tới) · cp2-phan-cong.md (spec.md §10 trỏ tới) · cp4-phan-cong.md (spec.md §9 trỏ tới)
+docs/plans/cp2-plan.md
+docs/plans/cp2-feedback-huan.md
+docs/plans/cp2-submission.md
+docs/plans/cp3-phan-cong.md
+docs/plans/cp3-submission.md
+docs/plans/cp4-huan-plan.md
+docs/plans/cp4-submission.md
